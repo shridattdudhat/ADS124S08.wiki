@@ -15,3 +15,6 @@
 | AIN01      | 11          |   | REFP         |    24       |
 | AIN00      | 12          |   | AGND         |    25       |
 | GND        | 13          |   | GND          |    26       |
+
+
+![image](https://user-images.githubusercontent.com/28555587/93362163-474e8380-f863-11ea-8213-5a7e38fbfbb2.png)
