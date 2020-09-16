@@ -18,8 +18,8 @@
 | AIN00      | 12          |   | AGND         |    25       |
 | GND        | 13          |   | GND          |    26       |
 
-![image](https://user-images.githubusercontent.com/28555587/93339148-db5f2180-f848-11ea-864d-20da49ae8d9b.png)
+![image](https://user-images.githubusercontent.com/28555587/93339717-8b348f00-f849-11ea-8baa-f572e47056fe.png)
 
-------------------------------------------------------------------------------------------------------------------
+![image](https://user-images.githubusercontent.com/28555587/93339467-401a7c00-f849-11ea-8a2e-687ee4ab0053.png)
 
-
+![image](https://user-images.githubusercontent.com/28555587/93339551-588a9680-f849-11ea-9f44-8fdf3ba57102.png)
